@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>할일 앱</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="card" aria-labelledby="app-title">
+      <div class="header">
+        <p class="eyebrow">Todo App</p>
+        <h1 id="app-title">오늘의 할일</h1>
+        <p class="description">할일을 추가하고, 수정하고, 삭제해 보세요.</p>
+      </div>
+
+      <form id="todo-form" class="todo-form" autocomplete="off">
+        <label class="sr-only" for="todo-input">할일 입력</label>
+        <input id="todo-input" type="text" placeholder="예: 자바스크립트 공부하기" maxlength="80">
+        <button type="submit">추가</button>
+      </form>
+
+      <div class="summary">
+        <span id="todo-count">0개의 할일</span>
+        <button id="clear-completed" type="button">완료 삭제</button>
+      </div>
+
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+      <p id="empty-message" class="empty-message">아직 등록된 할일이 없습니다.</p>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
